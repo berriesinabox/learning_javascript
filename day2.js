@@ -6,3 +6,12 @@ console.log(typeof "shivi")
 console.log(typeof age )
 console.log(typeof null)
 console.log(typeof undefined)
+
+/*
+6
+shivi
+string
+number
+object
+undefined
+*/
